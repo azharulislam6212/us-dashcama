@@ -1,0 +1,33 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "footer-group.json",
+  "context": {
+    "market": "new-zealand"
+  },
+  "sections": {
+    "footer": {
+      "settings": {},
+      "blocks": {
+        "contact_info_NPXRiV": {
+          "settings": {
+            "link_text_1": "Business Address: MV E-COMMERCE PTY LTD,  31 Sel Peacock Drive, Henderson, Auckland 0610, New Zealand",
+            "link_text_2": "support@dashvision.co.nz"
+          }
+        },
+        "links_ArATK7": {
+          "settings": {
+            "menu": "policies"
+          }
+        }
+      }
+    }
+  }
+}

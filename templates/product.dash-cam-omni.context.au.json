@@ -1,0 +1,27 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.dash-cam-omni.json",
+  "context": {
+    "market": "au"
+  },
+  "sections": {
+    "main": {
+      "settings": {},
+      "blocks": {
+        "caption_fHN76z": {
+          "settings": {
+            "caption_1": "SAVE A FURTHER $20.00 - BUY 2 FOR $259.99 |  JUST ADD 2 TO CART!"
+          }
+        }
+      }
+    }
+  }
+}

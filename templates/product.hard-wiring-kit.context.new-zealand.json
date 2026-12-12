@@ -1,0 +1,38 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.hard-wiring-kit.json",
+  "context": {
+    "market": "new-zealand"
+  },
+  "sections": {
+    "main": {
+      "settings": {},
+      "blocks": {
+        "features_mxUqy8": {
+          "settings": {
+            "feat_img_1": "shopify://shop_images/1_d3269b4a-966f-4b1c-b8df-bf8f053b4f51.png",
+            "feat_img_2": "shopify://shop_images/2_cb72a2a1-0fc2-4cb5-bbf5-f1b90a351eaf.png",
+            "feat_img_3": "shopify://shop_images/3_5c18d1b8-4508-40af-97b1-1ee1e70104e4.png",
+            "feat_img_4": "shopify://shop_images/4_b8cdd4c0-da7f-45d4-9c26-ebfcc841fb58.png",
+            "feat_img_5": "shopify://shop_images/5_a4520c42-ef22-4ebd-8baf-9c77602dcdca.png",
+            "feat_img_6": "shopify://shop_images/6_3dd9106d-88bc-42da-874e-d4c16d10be85.png",
+            "feat_img_7": "shopify://shop_images/7_9bd6473b-7601-48f7-bab5-aae395a4f8fa.png",
+            "feat_img_8": "shopify://shop_images/8_e4f55853-e9d9-4c6a-9a94-0f7d62cd31fb.png",
+            "feat_img_9": "shopify://shop_images/9_a0f1ce55-7cfc-4d04-8cbc-13ecbb8bdb58.png",
+            "feat_img_10": "shopify://shop_images/11_658a527a-f55f-46a2-b47d-351cb263c285.png",
+            "feat_img_11": "shopify://shop_images/10_45f5a17c-394c-4886-95a1-9b232af3422a.png",
+            "feat_img_12": "shopify://shop_images/8_e4f55853-e9d9-4c6a-9a94-0f7d62cd31fb_1.png"
+          }
+        }
+      }
+    }
+  }
+}

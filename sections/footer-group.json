@@ -1,0 +1,83 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "footer",
+  "name": "Footer group",
+  "sections": {
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "contact_info_NPXRiV": {
+          "type": "contact_info",
+          "settings": {
+            "logo": "shopify://shop_images/DashVision_750_x_450px_1.png",
+            "link_text_1": "Business Address: <br>Dash Vision 26A Acrylon Road, Salisbury South, SA, 5106, Australia",
+            "link_text_2": "support@dashvision.com.au",
+            "info_text": "<p></p><p></p>"
+          }
+        },
+        "links_W7eYYq": {
+          "type": "links",
+          "settings": {
+            "menu": "new-main-menu",
+            "show_menu_title": true
+          }
+        },
+        "links_ArATK7": {
+          "type": "links",
+          "settings": {
+            "menu": "footer",
+            "show_menu_title": true
+          }
+        },
+        "links": {
+          "type": "links",
+          "disabled": true,
+          "settings": {
+            "menu": "",
+            "show_menu_title": true
+          }
+        },
+        "newsletter": {
+          "type": "newsletter",
+          "settings": {
+            "image_width": 150,
+            "heading_size": "h3",
+            "title": "Subscribe to DashVision Newsletter for Exclusive Updates on Products & Offers",
+            "content": "<p>By signing up you're agreeing to our terms and conditions</p>"
+          }
+        }
+      },
+      "block_order": [
+        "contact_info_NPXRiV",
+        "links_W7eYYq",
+        "links_ArATK7",
+        "links",
+        "newsletter"
+      ],
+      "settings": {
+        "bg_color": "",
+        "text_color": "",
+        "btm_bg_color": "",
+        "btm_text_color": "",
+        "show_social_media": false,
+        "link_1": "#",
+        "link_2": "#",
+        "link_3": "#",
+        "link_4": "",
+        "copy_right_text": "",
+        "show_payment_icons": true
+      }
+    }
+  },
+  "order": [
+    "footer"
+  ]
+}

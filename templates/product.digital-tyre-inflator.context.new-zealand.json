@@ -1,0 +1,58 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.digital-tyre-inflator.json",
+  "context": {
+    "market": "new-zealand"
+  },
+  "sections": {
+    "product_page_features_RifWqt": {
+      "settings": {},
+      "blocks": {
+        "need_block_eJ7Rmm": {
+          "settings": {
+            "feat_bg_color": "#ffffff",
+            "feat_text_color": "#1a1a1a"
+          }
+        },
+        "need_block_hmbJre": {
+          "settings": {
+            "feat_bg_color": "#ffffff",
+            "feat_text_color": "#1a1a1a"
+          }
+        },
+        "need_block_p4e3T3": {
+          "settings": {
+            "feat_bg_color": "#ffffff",
+            "feat_text_color": "#1a1a1a"
+          }
+        },
+        "need_block_c4bLDD": {
+          "settings": {
+            "feat_bg_color": "#ffffff",
+            "feat_text_color": "#1a1a1a"
+          }
+        },
+        "need_block_7tkGmm": {
+          "settings": {
+            "feat_bg_color": "#ffffff",
+            "feat_text_color": "#1a1a1a"
+          }
+        }
+      }
+    },
+    "product_page_support_KaPiTY": {
+      "settings": {
+        "contact_text_color": "#1a1a1a"
+      },
+      "blocks": {}
+    }
+  }
+}

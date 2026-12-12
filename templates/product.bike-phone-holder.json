@@ -1,0 +1,695 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "vendor",
+          "disabled": true,
+          "settings": {}
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "heading_tag": "h1",
+            "custom_title": ""
+          }
+        },
+        "custom_reviews_iUM7e7": {
+          "type": "custom-reviews",
+          "settings": {
+            "img_1": "shopify://shop_images/1_9_2fbd2a9b-ff06-4c86-b9f7-8ff08a9795a8.png",
+            "img_2": "shopify://shop_images/1_9_9961086f-e8fb-400b-9d28-bd5234ad633b.png",
+            "img_3": "shopify://shop_images/1_9_5aae4f3d-f678-4f17-965e-2996099ccf4d.png",
+            "img_4": "shopify://shop_images/1_9_2b4317b0-e003-4054-b68c-7de86150baee.png",
+            "img_5": "shopify://shop_images/2_5_06dc4afd-2bec-4f93-9cde-7bee80d281f4.png",
+            "reviews_text": "Rated 4.71 out of 28 reviews"
+          }
+        },
+        "badges": {
+          "type": "badges",
+          "disabled": true,
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_taxes_notice": false
+          }
+        },
+        "caption_JHkjnn": {
+          "type": "caption",
+          "settings": {
+            "caption_img_1": "shopify://shop_images/icon-star-white.png",
+            "caption_1": "best seller",
+            "caption_2": ""
+          }
+        },
+        "rating": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {
+            "show_empty": false
+          }
+        },
+        "methods_XGKNX3": {
+          "type": "methods",
+          "settings": {
+            "clearpay_text": "or 4 interest-free payments of £19.99 with",
+            "klarna_text": "or pay later, get it tomorrow with"
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {
+            "collapse_content": false
+          }
+        },
+        "text_FQKenD": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Experience the ultimate co-pilot with out cutting-edge 7-inch screen Car Play Pro. Effortlessly connect your smartphone using either Android Auto or Apple Car Play, unlocking a world of functionality at your fingertips.<br/><br/>✓ Navigate with maps & stay connected with alerts.<br/>✓ Mirror link to display anything on your dashboard.<br/>✓ Rear camera for visibility and parking assistance.<br/>✓ Superior sound quality via your car's audio system.<br/></p>"
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "stack_blocks": true,
+            "selector_mode": "dropdown",
+            "color_mode": "block",
+            "size_chart_page": ""
+          }
+        },
+        "payment_terms": {
+          "type": "payment_terms",
+          "disabled": true,
+          "settings": {}
+        },
+        "separator": {
+          "type": "separator",
+          "disabled": true,
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_payment_button": true,
+            "show_gift_card_recipient": false,
+            "atc_button_background": "#81d7ff",
+            "atc_button_text_color": "#fffcfc",
+            "payment_button_background": "#73d3ff",
+            "payment_button_text_color": "#ffffff"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "disabled": true,
+          "settings": {}
+        },
+        "features_mxUqy8": {
+          "type": "features",
+          "settings": {
+            "feat_title": "Product Features",
+            "feat_img_1": "shopify://shop_images/1_d94bd1fc-a9a9-472d-8d7e-b5c226a6d777.png",
+            "feat_text_1": "360° Effortless Viewing",
+            "feat_img_2": "shopify://shop_images/3_5b48702d-1e73-42a8-86f0-c9ee32f3b333.png",
+            "feat_text_2": "Quick One-Hand Operation",
+            "feat_img_3": "shopify://shop_images/4_cb17a208-650c-40d6-95e3-0d14b11073eb.png",
+            "feat_text_3": "Universal Phone Compatibility",
+            "feat_img_4": "shopify://shop_images/6_81bf56b1-bed4-4d4c-9811-adcd791d219d.png",
+            "feat_text_4": "Three-way Secure Hold",
+            "feat_img_5": "shopify://shop_images/DIGITAL_TYRE_INFLATOR.png",
+            "feat_text_5": "Durable ABS Build",
+            "feat_img_6": "shopify://shop_images/5_aab29738-6c9d-4148-ad9e-9897d7da6331_1.png",
+            "feat_text_6": "Compact & Sleek Design",
+            "feat_img_7": "shopify://shop_images/digi_tyre_7.png",
+            "feat_text_7": "Lightweight & Portable",
+            "feat_img_8": "shopify://shop_images/Group_916.png",
+            "feat_text_8": "Secure Locking Mechanism",
+            "feat_img_9": "shopify://shop_images/digi_tyre_8.png",
+            "feat_text_9": "Multi-Vehicle Versatility",
+            "feat_img_10": "shopify://shop_images/digi_tyre_9.png",
+            "feat_text_10": "Weather Resistant",
+            "feat_img_11": "shopify://shop_images/digi_tyre_11.png",
+            "feat_text_11": "UV-Resistant Material",
+            "feat_img_12": "shopify://shop_images/digi_tyre_12.png",
+            "feat_text_12": "Tool Free installation",
+            "feat_text_13": "",
+            "feat_text_14": ""
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "custom_reviews_iUM7e7",
+        "badges",
+        "price",
+        "caption_JHkjnn",
+        "rating",
+        "methods_XGKNX3",
+        "description",
+        "text_FQKenD",
+        "variant_picker",
+        "payment_terms",
+        "separator",
+        "buy_buttons",
+        "quantity_selector",
+        "features_mxUqy8"
+      ],
+      "settings": {
+        "custom_title": "",
+        "full_width": true,
+        "show_fixed_add_to_cart": true,
+        "desktop_media_width": 55,
+        "desktop_media_layout": "carousel_thumbnails_bottom",
+        "mobile_media_size": "expanded",
+        "mobile_carousel_control": "dots",
+        "enable_video_autoplay": false,
+        "enable_video_looping": true,
+        "enable_image_zoom": false,
+        "max_image_zoom_level": 3,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "input_background": "rgba(0,0,0,0)",
+        "input_text_color": "",
+        "quantity_color": "",
+        "add_to_cart_color": ""
+      }
+    },
+    "product_page_static_features_MLjWED": {
+      "type": "product-page-static-features",
+      "blocks": {
+        "content_GAKc4f": {
+          "type": "content",
+          "settings": {
+            "text": "FAST & FREE DELIVERY"
+          }
+        },
+        "content_eBbU3p": {
+          "type": "content",
+          "settings": {
+            "text": "1 YEAR WARRANTY"
+          }
+        },
+        "content_rPiibg": {
+          "type": "content",
+          "settings": {
+            "text": "COMPATIBLE WITH ALL VEHICLES"
+          }
+        }
+      },
+      "block_order": [
+        "content_GAKc4f",
+        "content_eBbU3p",
+        "content_rPiibg"
+      ],
+      "disabled": true,
+      "settings": {
+        "background_color": "#000000",
+        "text_color": "#ffffff"
+      }
+    },
+    "product_page_features_RifWqt": {
+      "type": "product-page-features",
+      "blocks": {
+        "need_block_eJ7Rmm": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/tyre_pump_1.png",
+            "feat_bg_color": "rgba(0,0,0,0)",
+            "feat_text_color": "rgba(0,0,0,0)",
+            "feat_border_color": "rgba(0,0,0,0)",
+            "feat_text": "LED LIGHT"
+          }
+        },
+        "need_block_hmbJre": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/TYRE_PUMP_ICONS_V1_10.png",
+            "feat_bg_color": "rgba(0,0,0,0)",
+            "feat_text_color": "rgba(0,0,0,0)",
+            "feat_border_color": "rgba(0,0,0,0)",
+            "feat_text": "quick inflation"
+          }
+        },
+        "need_block_p4e3T3": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/15c_36572e90-7a8a-4b00-8dd3-2486c46cdad3.png",
+            "feat_bg_color": "rgba(0,0,0,0)",
+            "feat_text_color": "rgba(0,0,0,0)",
+            "feat_border_color": "rgba(0,0,0,0)",
+            "feat_text": "easy storage"
+          }
+        },
+        "need_block_c4bLDD": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/TYRE_PUMP_ICONS_V1_9.png",
+            "feat_bg_color": "rgba(0,0,0,0)",
+            "feat_text_color": "rgba(0,0,0,0)",
+            "feat_border_color": "rgba(0,0,0,0)",
+            "feat_text": "Digital Display"
+          }
+        },
+        "need_block_7tkGmm": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/14_baaa7abd-a474-447d-8b0b-1116c898e152.png",
+            "feat_bg_color": "rgba(0,0,0,0)",
+            "feat_text_color": "rgba(0,0,0,0)",
+            "feat_border_color": "rgba(0,0,0,0)",
+            "feat_text": "Compact & Portable"
+          }
+        },
+        "need_block_xkjQBM": {
+          "type": "need_block",
+          "disabled": true,
+          "settings": {
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_border_color": "",
+            "feat_text": "CALENDAR"
+          }
+        },
+        "need_block_PK9iP4": {
+          "type": "need_block",
+          "disabled": true,
+          "settings": {
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_border_color": "",
+            "feat_text": ""
+          }
+        },
+        "need_block_L84nRi": {
+          "type": "need_block",
+          "disabled": true,
+          "settings": {
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_border_color": "",
+            "feat_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "need_block_eJ7Rmm",
+        "need_block_hmbJre",
+        "need_block_p4e3T3",
+        "need_block_c4bLDD",
+        "need_block_7tkGmm",
+        "need_block_xkjQBM",
+        "need_block_PK9iP4",
+        "need_block_L84nRi"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_bg_color": "rgba(0,0,0,0)",
+        "section_text_color": "rgba(0,0,0,0)",
+        "section_title": "Product Features",
+        "section_des": ""
+      }
+    },
+    "index_section_product_feature_R8WYpQ": {
+      "type": "index-section-product-feature",
+      "blocks": {
+        "need_block_XmN7iT": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "G-SENSOR",
+            "feat_desc": "Detects sudden impacts, automatically saving and locking crucial footage to protect your evidence during an accident"
+          }
+        },
+        "need_block_dJJm9T": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "MOTION DETECTION",
+            "feat_desc": "Automatically starts recording when it senses movement around your vehicle, providing added security even when parked."
+          }
+        },
+        "need_block_7PRVVE": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "Night Vision",
+            "feat_desc": "Ensuring clear and detailed recordings even in low-light conditions, so you stay safe and secure at all times."
+          }
+        },
+        "need_block_HJnBMh": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "Loop Recording",
+            "feat_desc": "Automatically overwrites the oldest footage when the memory card is full, ensuring continuous and uninterrupted recording without any manual intervention."
+          }
+        },
+        "need_block_VHiNeG": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "Audio Recording",
+            "feat_desc": "Capturing all sounds inside and around your vehicle to provide comprehensive evidence and context for every incident."
+          }
+        },
+        "need_block_9CAKjQ": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "Rear camera",
+            "feat_desc": "Offering complete front and back coverage. It not only captures all angles for enhanced safety but also assists in parking by providing a clear view of what's behind your vehicle."
+          }
+        }
+      },
+      "block_order": [
+        "need_block_XmN7iT",
+        "need_block_dJJm9T",
+        "need_block_7PRVVE",
+        "need_block_HJnBMh",
+        "need_block_VHiNeG",
+        "need_block_9CAKjQ"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_bg_color": "",
+        "section_text_color": "",
+        "section_subtitle": "",
+        "section_title": "MORE FEATURES",
+        "section_des": ""
+      }
+    },
+    "product_page_in_box_zbDwPr": {
+      "type": "product-page-in-box",
+      "blocks": {
+        "need_block_mGKwcy": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/8_d7e313b2-ecdb-4ae5-9829-ed0150f97a5d.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "Tyre Inflator Box"
+          }
+        },
+        "need_block_Vrq79Y": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/7_6ecc56cc-6e53-408d-8769-32dc8f8df856.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "Tyre Inflator"
+          }
+        },
+        "need_block_KVbtMQ": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/22_c70dc823-e413-4bf8-a46c-9bd5591c9d04.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "Attachment Nozzles"
+          }
+        },
+        "need_block_qVy4CG": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/21.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "3m Power Cord"
+          }
+        },
+        "need_block_jHiz3H": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/20_87a7b343-3070-4bfb-b658-562900e6c6d1.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "50cm Inflatable Tube"
+          }
+        },
+        "need_block_NtdMf7": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/digi_tyre_2.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "User Manual"
+          }
+        },
+        "need_block_rjeNHJ": {
+          "type": "need_block",
+          "disabled": true,
+          "settings": {
+            "feat_img": "shopify://shop_images/14_baaa7abd-a474-447d-8b0b-1116c898e152_1.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "Compact & Portable"
+          }
+        }
+      },
+      "block_order": [
+        "need_block_mGKwcy",
+        "need_block_Vrq79Y",
+        "need_block_KVbtMQ",
+        "need_block_qVy4CG",
+        "need_block_jHiz3H",
+        "need_block_NtdMf7",
+        "need_block_rjeNHJ"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_bg_color": "rgba(0,0,0,0)",
+        "section_text_color": "",
+        "section_title": "What's in the box?",
+        "section_des": ""
+      }
+    },
+    "product_page_specifications_f7bXLL": {
+      "type": "product-page-specifications",
+      "blocks": {
+        "need_block_VmwGFM": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "01",
+            "spec_title": "35L/min",
+            "spec_text": "AirFlow Rate"
+          }
+        },
+        "need_block_fjDpBQ": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "02",
+            "spec_title": "3 Metres",
+            "spec_text": "Power Cord Length"
+          }
+        },
+        "need_block_LzqYYV": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "03",
+            "spec_title": "150 PSI",
+            "spec_text": "Maximum Pressure"
+          }
+        },
+        "need_block_R6Hwiz": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "04",
+            "spec_title": "12V DC",
+            "spec_text": "Power Source"
+          }
+        },
+        "need_block_CUFT3C": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "05",
+            "spec_title": "120W",
+            "spec_text": "Motor Power"
+          }
+        },
+        "need_block_PD3B76": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "06",
+            "spec_title": "850g",
+            "spec_text": "Weight"
+          }
+        },
+        "need_block_7eUrRf": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "07",
+            "spec_title": "50cm",
+            "spec_text": "Inflatable Tube Length"
+          }
+        },
+        "need_block_AGMbKm": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "08",
+            "spec_title": "14.5 X 6 X 20.5cm",
+            "spec_text": "Dimensions"
+          }
+        }
+      },
+      "block_order": [
+        "need_block_VmwGFM",
+        "need_block_fjDpBQ",
+        "need_block_LzqYYV",
+        "need_block_R6Hwiz",
+        "need_block_CUFT3C",
+        "need_block_PD3B76",
+        "need_block_7eUrRf",
+        "need_block_AGMbKm"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_bg_color": "rgba(0,0,0,0)",
+        "section_text_color": "",
+        "section_title": "Specifications",
+        "section_des": ""
+      }
+    },
+    "index_section_savings_wKykA8": {
+      "type": "index-section-savings",
+      "disabled": true,
+      "settings": {
+        "background": "shopify://shop_images/Untitled_design_-_2024-09-09T134825.512_1_1.png",
+        "text_color": "",
+        "content": "Stay road-ready with perfect tyre pressure, wherever your journey leads.",
+        "btn_bg_color": "",
+        "btn_text_color": "",
+        "btn_text": "",
+        "btn_link": ""
+      }
+    },
+    "product_page_support_KaPiTY": {
+      "type": "product-page-support",
+      "blocks": {
+        "need_block_e48LYj": {
+          "type": "need_block",
+          "settings": {
+            "question": "Will this phone holder fit my device?",
+            "answer": "Yes, the holder has a universal fit that accommodates all phone sizes, including phones with heavy-duty cases."
+          }
+        },
+        "need_block_V3URfW": {
+          "type": "need_block",
+          "settings": {
+            "question": "Can I rotate my phone between portrait and landscape modes?",
+            "answer": "Absolutely! The mount features 360° rotation, allowing you to easily switch between portrait and landscape for optimal viewing."
+          }
+        },
+        "need_block_xpBfbm": {
+          "type": "need_block",
+          "settings": {
+            "question": "Does the mount stay secure on rough terrain?",
+            "answer": "Yes, the 3-point support system ensures a stable hold, keeping your phone secure even on bumpy roads or rough rides."
+          }
+        },
+        "need_block_kdTEti": {
+          "type": "need_block",
+          "settings": {
+            "question": "Can I use this mount on different vehicles?",
+            "answer": "Yes, the mount is versatile and can be used on bikes, cars, scooters, prams, and other vehicles."
+          }
+        },
+        "need_block_n8iXW9": {
+          "type": "need_block",
+          "settings": {
+            "question": "Is it easy to remove the phone from the mount?",
+            "answer": "Yes, the mount features one-hand operation with a quick-release button, making it easy to secure or remove your phone quickly."
+          }
+        },
+        "need_block_r9qckA": {
+          "type": "need_block",
+          "disabled": true,
+          "settings": {
+            "question": "Can the inflator be used on other inflatable items besides tyres?",
+            "answer": "Yes, you can use it to inflate items like bicycle tyres, sports equipment, and inflatable toys, as long as the appropriate adapter is used."
+          }
+        }
+      },
+      "block_order": [
+        "need_block_e48LYj",
+        "need_block_V3URfW",
+        "need_block_xpBfbm",
+        "need_block_kdTEti",
+        "need_block_n8iXW9",
+        "need_block_r9qckA"
+      ],
+      "settings": {
+        "section_bg_color": "#f3f5f7",
+        "section_text_color": "#1a1a1a",
+        "section_title": "FAQ's",
+        "caption": "Please read our FAQs to find out more.",
+        "contact_bg_color": "#e9ebee",
+        "contact_text_color": "rgba(0,0,0,0)",
+        "contact_title": "Didn’t find your answer?",
+        "contact_desc": "Don't hesitate to contact us",
+        "contact_img": "shopify://shop_images/Group_942.png"
+      }
+    },
+    "1717013687aa44515d": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_DrpdKg": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_DrpdKg"
+      ],
+      "settings": {
+        "full_width": true,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "enable_review_integration": true,
+        "review_header_gradient": "linear-gradient(135deg, rgba(255, 194, 102, 1), rgba(255, 163, 26, 1) 100%)",
+        "review_header_text_color": "#000000",
+        "review_button_background": "#000000",
+        "review_button_text_color": "#ffffff"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "product_page_static_features_MLjWED",
+    "product_page_features_RifWqt",
+    "index_section_product_feature_R8WYpQ",
+    "product_page_in_box_zbDwPr",
+    "product_page_specifications_f7bXLL",
+    "index_section_savings_wKykA8",
+    "product_page_support_KaPiTY",
+    "1717013687aa44515d"
+  ]
+}

@@ -1,0 +1,40 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "page.user-guide.json",
+  "context": {
+    "market": "au"
+  },
+  "sections": {
+    "innerpage_comparison_RUn4rL": {
+      "settings": {},
+      "blocks": {
+        "product_block_C4yQLE": {
+          "settings": {
+            "old_price": "$399.99",
+            "sale_price": "$199.99"
+          }
+        },
+        "product_block_iA9ttg": {
+          "settings": {
+            "old_price": "$279.99",
+            "sale_price": "$139.99"
+          }
+        },
+        "product_block_BnmVXV": {
+          "settings": {
+            "sale_price": "$299.99",
+            "old_price": "$499.99"
+          }
+        }
+      }
+    }
+  }
+}

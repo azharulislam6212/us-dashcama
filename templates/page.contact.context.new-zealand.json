@@ -1,0 +1,23 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "page.contact.json",
+  "context": {
+    "market": "new-zealand"
+  },
+  "sections": {
+    "contact": {
+      "settings": {
+        "content": "<p>Please fill out the form below and we will get back to you within 1 working day(s).</p><p>Alternatively you can contact us directly via email:</p><p><strong>Company Address:</strong> <strong>MV E-COMMERCE PTY LTD, </strong> 31 Sel Peacock Drive, Henderson, Auckland 0610, New Zealand</p><p><strong>Email Address:</strong> support@dashvision.co.nz</p>"
+      },
+      "blocks": {}
+    }
+  }
+}
