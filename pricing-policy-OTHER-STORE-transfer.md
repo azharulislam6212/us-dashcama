@@ -122,7 +122,9 @@ Impact's schema uses plain English labels (no `t:` keys) — keep that style.
 }
 ```
 
-**1c. New group "Pricing Policy"** — insert as its own group right before the `"Cart"` group. **`enable_pricing_policy` must default to `true`.**
+**1c. New group "Pricing Policy"** — insert as its own group right before the `"Cart"` group. **`enable_pricing_policy` must default to `true`.** **`pricing_policy_alignment` is a `select` with Left / Center / Right / Justify, default `justify`** (Shopify's `text_alignment` type has no justify option, so don't use it).
+
+> **If an older version of this feature is already installed:** update it, don't skip it. Make sure `enable_pricing_policy` has `"default": true`, replace the old `"type": "text_alignment"` setting with the `select` below (same id), change the Liquid fallback in `pricing-policy-modal.liquid` to `default: 'justify'`, and add the `.pricing-policy-modal__text--justify` CSS rule. Values already saved in the store (e.g. `left`, or the policy turned off) win over the new defaults, so tell me to check them in the Theme Editor.
 ```json
 {
   "name": "Pricing Policy",
@@ -157,11 +159,29 @@ Impact's schema uses plain English labels (no `t:` keys) — keep that style.
       "visible_if": "{{ settings.enable_pricing_policy }}"
     },
     {
-      "type": "text_alignment",
+      "type": "select",
       "id": "pricing_policy_alignment",
       "label": "Content alignment",
       "info": "Aligns the popup content only. The heading and subheading stay left aligned.",
-      "default": "left",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "center",
+          "label": "Center"
+        },
+        {
+          "value": "right",
+          "label": "Right"
+        },
+        {
+          "value": "justify",
+          "label": "Justify"
+        }
+      ],
+      "default": "justify",
       "visible_if": "{{ settings.enable_pricing_policy }}"
     }
   ]
@@ -379,7 +399,7 @@ Supported variables
     {%- endif -%}
 
     {%- if settings.pricing_policy_content != blank -%}
-      <div class="pricing-policy-modal__text prose pricing-policy-modal__text--{{ settings.pricing_policy_alignment | default: 'left' }}">
+      <div class="pricing-policy-modal__text prose pricing-policy-modal__text--{{ settings.pricing_policy_alignment | default: 'justify' }}">
         {{- settings.pricing_policy_content -}}
       </div>
     {%- endif -%}
@@ -751,6 +771,11 @@ compare-at-price[hidden] + .pricing-policy__button {
   text-align: right;
 }
 
+.pricing-policy-modal__text--justify,
+.pricing-policy-modal__text--justify * {
+  text-align: justify;
+}
+
 @media screen and (max-width: 699px) {
   .pricing-policy-modal__heading {
     font-size: 22px;
@@ -830,7 +855,7 @@ Skip partial override files that only hold a few keys and fall back to `en.defau
 - **On** + variant with compare-at price → 30px Roobert Bold red price | 18px grey struck compare-at with `Comp value ⓘ` (12px) right under it | red 53×31 Sale badge (16px Roobert SemiBold); all vertically centered (matches `dash-Option-3.svg`). DevTools: computed `font-family` is the Roobert family and `font-weight` is 400 (no faux bold).
 - Switch to a variant **without** compare-at price → compare-at, link and Sale badge disappear, price turns the Regular price color; back to a sale variant → they come back.
 - Click `Comp value` → popup fades in centered, 732×377 white card, 25px radius, "Pricing Policy" 25px (title case), bold "Comparable Value", 16px/25px paragraph (matches `Dash-Pop-up.svg`); page behind doesn't scroll; popup is above the header/sticky bar. Closes with X, overlay click and Esc; focus returns to the link.
-- Popup heading blank → translated "Pricing Policy"; subheading blank → hidden; Content alignment changes only the paragraph.
+- Popup heading blank → translated "Pricing Policy"; subheading blank → hidden; Content alignment (Left / Center / Right / Justify, default **Justify**) changes only the paragraph.
 - Product cards (incl. `#custom-collection`): price colors applied, red Sale badge in the card badge list next to any custom metafield badge (not on top of it); card font sizes unchanged.
 - Product page: the red Sale badge shows on a sale variant **even with Product card → "Show discount" off or "Discount mode" = percentage** (proves the Sale badge capture sits outside the `discount` branch of `product-badges.liquid`).
 - Line endings: every edited file keeps its original line endings (with `git config core.autocrlf true`, `git apply` writes CRLF — convert back if the file was LF).
